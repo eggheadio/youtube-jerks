@@ -12,7 +12,7 @@
     "axios": "^0.18.0",
     "dotenv": "^6.2.0",
     "google-auth-library": "^2.0.2",
-    "googleapis": "^36.0.0",
+    "googleapis": "^172.0.0",
     "lodash": "^4.17.11"
   }
 }
